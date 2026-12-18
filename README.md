@@ -3,4 +3,4 @@
 Full description of the project coming soon.
 Contact me for more details.
 
-Project page: <https://maximechabriel.github.io/research.html#bibliographie-de-la-france>
+Project page: <https://anr.fr/Projet-ANR-22-CE54-0011>
