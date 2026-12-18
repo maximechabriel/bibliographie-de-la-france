@@ -1,0 +1,7 @@
+# Only the README goes to GitHub for now.
+# Everything else of the project stays in Dropbox.
+/*
+!/.gitignore
+!/README.md
+desktop.ini
+.dropbox
